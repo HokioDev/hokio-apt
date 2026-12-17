@@ -6,3 +6,7 @@
 *.deb binary
 *.gpg binary
 *.gz binary
+/dists/** -text
+/edge/*.js text eol=lf
+/edge/*.toml text eol=lf
+/dists/**/by-hash/** binary

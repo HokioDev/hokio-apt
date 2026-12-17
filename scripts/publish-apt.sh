@@ -22,6 +22,15 @@ for architecture in amd64 arm64; do
     dpkg-scanpackages --arch "$architecture" pool /dev/null
   ) >"$binary_dir/Packages"
   gzip -9n -c "$binary_dir/Packages" >"$binary_dir/Packages.gz"
+  # Clients with a cached InRelease must be able to fetch the matching index.
+  for bits in 256 512; do
+    store="$binary_dir/by-hash/SHA$bits"
+    install -d -m 0755 "$store"
+    for index in "$binary_dir/Packages" "$binary_dir/Packages.gz"; do
+      digest=$("sha${bits}sum" "$index" | cut -d' ' -f1)
+      install -m 0644 "$index" "$store/$digest"
+    done
+  done
 done
 
 cat >"$root/.work-release.conf" <<'EOF'
