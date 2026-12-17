@@ -26,5 +26,5 @@ The native package installs `/usr/bin/hokio`. The existing `hokio-agent` package
 - `arm64`
 
 Packages are generated from the verified release binaries published in
-[`m-nader90/hokio-releases`](https://github.com/m-nader90/hokio-releases).
+[`HokioDev/hokio-releases`](https://github.com/HokioDev/hokio-releases).
 
