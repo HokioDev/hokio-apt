@@ -1,13 +1,13 @@
 Package: hokio
-Version: 0.2.0~alpha.13
+Version: 0.2.0~alpha.16
 Architecture: arm64
 Maintainer: Takhayal <packages@hokio.top>
 Depends: ca-certificates
-Filename: pool/main/h/hokio/hokio_0.2.0~alpha.13_arm64.deb
-Size: 1466562
-MD5sum: b5488aa495fc2656153650d007b584c6
-SHA1: 492b640d0379197a38146ef0bd6d34aa4432c726
-SHA256: 213b68666aba7e100a84e246b78a348766dd0c4fc6e0c6c3fe5a45b687092750
+Filename: pool/main/h/hokio/hokio_0.2.0~alpha.16_arm64.deb
+Size: 1473528
+MD5sum: e1a6efd8f43cf927d0b58dfd934b4762
+SHA1: a0641457fe61fa15b0a9c724652e00b9160ba368
+SHA256: d89f69c03460229109210e8a8e5f93cc8d6d466c6af189c11e5e0b8beae3b8a7
 Section: net
 Priority: optional
 Homepage: https://hokio.dev

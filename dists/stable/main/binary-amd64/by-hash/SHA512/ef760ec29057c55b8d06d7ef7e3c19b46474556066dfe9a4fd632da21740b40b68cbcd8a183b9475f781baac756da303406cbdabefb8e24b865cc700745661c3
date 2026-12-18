@@ -1,0 +1,36 @@
+Package: hokio
+Version: 0.2.0~alpha.16
+Architecture: amd64
+Maintainer: Takhayal <packages@hokio.top>
+Depends: ca-certificates
+Filename: pool/main/h/hokio/hokio_0.2.0~alpha.16_amd64.deb
+Size: 1579896
+MD5sum: 3617ad935b51f17210c9ff26a69998a7
+SHA1: b66f8e7c9ea98421bdd240f8c82cad25bbd0ac33
+SHA256: 100240bcb9b5f3cad8623200a5f1f2923aaca72f823f0d33dc9c401af4b49995
+Section: net
+Priority: optional
+Homepage: https://hokio.dev
+Description: Secure outbound connector for Hokio
+ Hokio Agent gives a local application a permanent HTTPS URL without opening
+ an inbound firewall port. Registration uses a short-lived one-time code and
+ the connector runs as the current user.
+
+Package: hokio-agent
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Takhayal <packages@hokio.top>
+Depends: libc6 (>= 2.17), zlib1g, ca-certificates
+Filename: pool/main/h/hokio-agent/hokio-agent_0.1.0_amd64.deb
+Size: 12792412
+MD5sum: 3dfc8004452fdf7c08be5e9e63a63c48
+SHA1: 990942d5364f5b436c65029e978cf40c0f4643d0
+SHA256: 6a6cabcecb4c7db120c2fb25a640c92cd96cac2ae6153180a97b23954fbd7dc7
+Section: net
+Priority: optional
+Homepage: https://hokio.dev
+Description: Secure outbound connector for Hokio
+ Hokio Agent gives a local application a permanent HTTPS URL without opening
+ an inbound firewall port. Registration uses a short-lived one-time code and
+ the connector runs as the current user.
+
